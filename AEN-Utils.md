@@ -96,33 +96,18 @@ const campaignData = {
 aenUtils.saveToFile(campaignData);
 
 // Save the campaign data to a file
-
 aenUtils.saveToFile(campaignData);
 
-
 // Load a campaign from a file input (assuming you have a file input element in your HTML)
-
 const fileInput = document.querySelector('input[type="file"]');
-
 fileInput.addEventListener('change', (event) => {
-
     const file = event.target.files[0];
-
-    
-
     aenUtils.loadFromFile(file)
-
         .then(campaign => {
-
             console.log("Campaign Loaded:", campaign);
-
         })
-
         .catch(error => {
-
             console.error("Error loading campaign:", error);
-
         });
-
 });
 ```
